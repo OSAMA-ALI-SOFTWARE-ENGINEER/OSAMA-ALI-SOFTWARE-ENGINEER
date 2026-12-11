@@ -1,148 +1,34 @@
-<h1 align="center">Hi 👋, I'm Osama Ali</h1>
+# Hi, I'm Osama Ali 👋
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Software+Engineer;WordPress+Full+Stack+Developer;MERN+Stack+Enthusiast;Performance+Optimization+Expert" alt="Typing SVG" />
-  </a>
-</p>
+**Full-Stack Developer — WordPress themes & plugins, PHP/Laravel, React**
+📍 Lisbon, Portugal · 🎓 MSc Computer Engineering @ Iscte (in progress)
 
-<!-- <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
-</p> -->
+I build production web systems with 4+ years of professional experience: custom WordPress themes and plugins from scratch, PHP/MySQL backends, e-commerce builds, and React frontends — with a focus on performance, SEO and clean, maintainable code. Most recently Senior Web & WordPress Full-Stack Developer at Devcubix (Best Performance Award, Apr 2026), where I also mentored developers and led technical planning.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="500" />
-</p>
+🌐 Portfolio: [osama-ali.com](https://osama-ali.com) · 💼 [LinkedIn](https://www.linkedin.com/in/osama-alibs/) · ✉️ osama.websecure@gmail.com
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="500" />
-</p>
+## Featured projects
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="500" />
-</p>
-<h3 align="center">A passionate Developer converting ideas into reality.</h3>
+- **[Trustpilot Review Engine](https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/trustpilot_review_engine)** — WordPress plugin that fetches Trustpilot reviews via JSON-LD/API, stores them in the database and displays them with shortcodes/widgets. *(PHP, JavaScript)*
+- **[HakMobiles](https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/HakMobiles)** — offline-first wholesale tracker: React app with local SQLite syncing to a Laravel 13 API (PHP 8.3); stock, profit and partner balances derived from ledger rows. *(Laravel, React, TypeScript)*
+- **[ISCTE Timetable Management](https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/iscte-timetable-management-ads)** — layered-architecture web app that imports ISCTE timetable data (26,019 lessons), assesses timetable quality and optimises classroom allocation. *(Python/Flask, SQLite, unit-tested domain layer)*
+- **[Filter Gate Plugin](https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/Filter-Gate-Plugin)** — WordPress Gutenberg block plugin for navigation-based archive filtering with restricted category access. *(PHP, Gutenberg)*
+- **[Video Gallery Plugin](https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/Video-gallery-and-layout-Plugin)** — custom WordPress plugin for YouTube/Vimeo/local video galleries with a responsive interface. *(PHP)*
+- **[Gatepass Management System](https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/Gatepass-Management-System)** — PHP/MySQL system for visitor and vehicle registration, tracking and reporting at guarded facilities. *(PHP, MySQL, Bootstrap)*
 
-<div align="center">
- 
-  • 👨‍💻 I’m a **Software Engineer** based in **Pakistan**.
-  <br>
-  • 🚀 Currently working as a **Sr. WordPress Full Stack Developer** at **DevCubix Pvt Ltd**.
-  <br>
-  • 🛠️ Specializing in **Custom Theme/Plugin Development, PHP, and MERN Stack Developer**.
-  <br>
-  • 🌱 Currently expanding my skills in **MEVN Stack and Shopify Custom Dev**.
-  <br>
-  • 📫 Reach me at **osama.websecure@gmail.com**.
-  <br>
-  • ⚡ Career Highlight: **4 Years Experience** across **5 Companies**.
+## Tech stack
 
-</div>
+**WordPress & PHP:** custom themes/plugins, ACF Pro, WooCommerce, Elementor, WPBakery, Gutenberg blocks, hooks/filters, REST API integrations
+**Backend:** PHP, Laravel, MySQL, Node.js/Express, Supabase
+**Frontend:** React, Next.js, Vue.js, TypeScript, JavaScript/jQuery, HTML/CSS/SCSS, Tailwind, Bootstrap, GSAP
+**Also:** Git/GitHub, Figma-to-code, technical SEO, Core Web Vitals / speed optimisation, Shopify custom development
 
-<br/>
+## Background
 
-<div align="center">
-  <a href="https://linkedin.com/in/osama-alibs" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-   <a href="https://osama-ali.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=mega&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://osama-ali.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=mega&logoColor=white" target="_blank" />
-  </a>
-</div>
+- BCS in Software Engineering, AWKUM (2020–2024) — degree internally recognised by Iscte, Nov 2026
+- Meta Front-End Developer Specialization (2024)
+- Roles at Devcubix, Ikonic Dev, Duseca Software, Infiniti Software and LTE Marketing Agency, plus freelance work
 
-<hr/>
+## Currently
 
-<h3 align="center">💻 Languages and Tools</h3>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-&nbsp;
-<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
-&nbsp;
-<img src="https://img.shields.io/badge/Vue-111111?style=for-the-badge&logo=vue.js&logoColor=4FC08D" />
-&nbsp;
-<img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Tailwind-111111?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" />
-&nbsp;
-<img src="https://img.shields.io/badge/WordPress-111111?style=for-the-badge&logo=wordpress&logoColor=21759B" />
-&nbsp;
-<img src="https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=777BB4" />
-&nbsp;
-<img src="https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=FF2D20" />
-&nbsp;
-<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-&nbsp;
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" />
-&nbsp;
-<img src="https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=F24E1E" />
-
-</p>
-<!-- <h3 align="center">💻 Languages and Tools</h3>
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a>
-  <a href="https://reactjs.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-  </a>
-  <a href="https://greensock.com/gsap/" target="_blank"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/gsap-greensock.svg" alt="gsap" width="40" height="40"/> 
-  </a>
-
-  <a href="https://wordpress.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg" alt="wordpress" width="40" height="40"/> 
-  </a>
-  <a href="https://www.php.net" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-  </a>
-  
-  <a href="https://laravel.com/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/> 
-  </a>
-  
-  <a href="https://www.mysql.com/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a>
-  
-  <a href="https://git-scm.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a>
-  <a href="https://www.figma.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-  </a>
-</p> -->
-
-<br/>
-
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OSAMA-ALI-SOFTWARE-ENGINEER&show_icons=true&theme=tokyonight" alt="Osama's Stats" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=OSAMA-ALI-SOFTWARE-ENGINEER&theme=tokyonight" alt="Osama's Streak" />
-</div> -->
-
-<h3 align="center">Here's a random engineering quote:</h3>
-<p align="center">
-<img align="center" height="150px" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="500" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/OSAMA-ALI-SOFTWARE-ENGINEER/OSAMA-ALI-SOFTWARE-ENGINEER/output/github-contribution-grid-snake.svg" alt="snake animation"/>
-</p>
+Studying for my MSc in Computer Engineering at Iscte in Lisbon and open to remote full-stack, WordPress and PHP roles in Portugal and Europe. Reach me at **osama.websecure@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/osama-alibs/).
